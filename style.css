@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+hr {
+    width: 500px;
+}
+
+#erros {
+    color:red;
+}
+
+#tabela {
+    width: 450px;
+    height: 450px;
+
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#opcoes {
+    width: 450px;
+    height: 50px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.quadrados {
+    width: 48px;
+    height: 48px;
+    border:1px solid lightgray;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.numero {
+    width: 43px;
+    height: 43px;   
+    border: 1px solid black;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2px;
+    cursor: pointer;
+    transition: width 0.2s ease, height 0.2s ease, background-color 0.2s ease;
+}
+
+.numero:hover {
+    width: 46px;
+    height: 46px;
+    background-color: #888888;
+}
+
+.number-selected {
+    background-color: #888888;
+}
+
+.jogo-inicial {
+    background-color: rgb(241, 241, 241);
+}
+
+.linha-horizontal {
+    border-bottom: 1px solid black;
+}
+
+.linha-vertical {
+    border-right: 1px solid black;
+}
+
+
+
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    height: 40px;
+    cursor: pointer;
+    width: 200px;
+    margin: 0 5px;
+    box-sizing: border-box;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+    transition: transform 0.3s ease, background-color 0.3s ease; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); 
+}
+
+button:hover {
+    background-color: purple; 
+    transform: translateY(-2px); 
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    width: 450px;
+    margin: 15px auto; 
+    padding: 0 5px; 
+}

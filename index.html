@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUDOKU</title>
+    <link rel="icon" href="logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="sudoku.js"></script>
+    <script src="levelGenerator.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.js"></script>
+
+    <div class="button-container">
+    <button onclick="window.location.reload()">Novo Jogo</button>
+    <button onclick="giveUp()">Desistir</button>
+    </div>
+
+    <div class="difficulty-container">
+        <button onclick="newGame(36)">Fácil</button>
+        <button onclick="newGame(46)">Médio</button>
+        <button onclick="newGame(56)">Difícil</button>
+        <button onclick="newGame(66)">Extremo</button>
+    </div>
+
+</head>
+<body>
+    
+<h1>Sudoku</h1>
+        <hr>
+        <h2 id="erros">0</h2>
+
+        <!-- caixa 9x9 -->
+        <div id="tabela"></div>
+        <br>
+        <div id="opcoes">
+        </div>
+
+</body>
+</html>
